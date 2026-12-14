@@ -33,12 +33,12 @@ jobs:
 
       # Runs a single command using the runners shell
       - name: Ramo dell'aria
-        uses: matteopic/therion-container@6.2.0
+        uses: matteopic/therion-container@6.4.1
         with:
           thconfig: 'GrottaDelFiume.thconfig'
 
       - name: Ramo dell'aria
-        uses: matteopic/therion-container@6.2.0
+        uses: matteopic/therion-container@6.4.1
         with:
           thconfig: 'RamoDellAria.thconfig'
 
