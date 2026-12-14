@@ -29,7 +29,7 @@ jobs:
     # Steps represent a sequence of tasks that will be executed as part of the job
     steps:
       # Checks-out your repository under $GITHUB_WORKSPACE, so your job can access it
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # Runs a single command using the runners shell
       - name: Ramo dell'aria
@@ -43,7 +43,7 @@ jobs:
           thconfig: 'RamoDellAria.thconfig'
 
       - name: Retrieve CaveView.js
-        uses: robinraju/release-downloader@v1.8
+        uses: robinraju/release-downloader@v1.13
         with:
           repository: "aardgoose/CaveView.js"
           latest: true
@@ -56,11 +56,11 @@ jobs:
           rm -f CaveView.zip
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v2
+        uses: actions/upload-pages-artifact@v7
         with:
           # Upload 'out' directory
           path: 'out'
 
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v2
+        uses: actions/deploy-pages@v4
